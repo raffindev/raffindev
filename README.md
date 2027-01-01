@@ -18,22 +18,9 @@ My approach combines practical problem-solving, clean code, automated testing an
 
 ## Tech Stack
 
-<table width="100%">
-  <tr>
-    <td align="center" width="25%"><img src="./assets/icons/python.svg" width="54" height="54" alt="Python"><br><strong>Python</strong></td>
-    <td align="center" width="25%"><img src="./assets/icons/fastapi.svg" width="54" height="54" alt="FastAPI"><br><strong>FastAPI</strong></td>
-    <td align="center" width="25%"><img src="./assets/icons/postgresql.svg" width="54" height="54" alt="PostgreSQL"><br><strong>PostgreSQL</strong></td>
-    <td align="center" width="25%"><img src="./assets/icons/mysql.svg" width="54" height="54" alt="MySQL"><br><strong>MySQL</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="./assets/icons/git.svg" width="54" height="54" alt="Git"><br><strong>Git</strong></td>
-    <td align="center" width="25%"><img src="./assets/icons/github.svg" width="54" height="54" alt="GitHub"><br><strong>GitHub</strong></td>
-    <td align="center" width="25%"><img src="./assets/icons/pytest.svg" width="54" height="54" alt="pytest"><br><strong>pytest</strong></td>
-    <td align="center" width="25%"><img src="./assets/icons/postman.svg" width="54" height="54" alt="Postman"><br><strong>Postman</strong></td>
-  </tr>
-</table>
-
-Python · FastAPI · PostgreSQL · MySQL · SQL · Git · GitHub · pytest · Postman
+<p align="center">
+  <img src="./assets/layout/tech-stack.svg" width="100%" alt="Python · FastAPI · PostgreSQL · MySQL · Git · GitHub · pytest · Postman">
+</p>
 
 ## Featured Projects
 
