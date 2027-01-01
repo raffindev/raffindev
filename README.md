@@ -1,92 +1,93 @@
 # Rafael Souza
 
-**BACKEND DEVELOPMENT | PYTHON**
+**BACKEND DEVELOPMENT**
 
-`Python` · `PostgreSQL` · `SQL` · `Object-Oriented Programming` · `Automated Testing`
+<p align="center">
+  <a href="https://www.linkedin.com/in/rsouzadev/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:arch.rsouza@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/raffindev">GitHub</a> &nbsp;·&nbsp;
+  São Paulo, Brazil
+</p>
 
-São Paulo, Brazil
+## About Me
 
----
+I'm a Systems Analysis and Development student focused on backend development with Python, APIs, relational databases and software engineering.
 
-## About
-
-I'm a Systems Analysis and Development student focused on building a career in **Backend Development with Python**.
-
-I develop practical projects to strengthen my skills in data processing, relational databases, business rules, data integrity, and automated testing. My current work includes a financial data ingestion pipeline using public datasets from Brazil's Securities and Exchange Commission (CVM).
-
-I'm also studying HTTP, REST API design, and deployment tools as I expand my backend development skills.
-
----
-
-## Featured Project
-
-### [FundWatch — Financial Data Ingestion Pipeline](https://github.com/raffindev/fundwatch)
-
-A Python backend project that processes public investment fund reports from the **Brazilian Securities and Exchange Commission (CVM)**.
-
-The current **v0.1** focuses on CSV ingestion, data validation, PostgreSQL persistence, duplicate prevention, historical revisions, transaction control, and import auditing.
-
-**Highlights from local validation (November 2026):**
-
-- Processed and persisted **537,880 daily reports** from a real CVM dataset
-- Registered **25,507 unique funds**
-- **94 automated tests passing** with pytest in the recorded validation
-- Uses **PostgreSQL 18** and **Psycopg 3** for relational persistence and transactions
-
-**Current stage:** CLI-based ingestion pipeline. The REST API (FastAPI), Docker Compose, and CI are planned enhancements, **not yet implemented**.
-
-`Python` `PostgreSQL` `Psycopg 3` `pytest` `Data Validation` `SQL`
-
-[Explore FundWatch](https://github.com/raffindev/fundwatch)
-
----
-
-## Other Project
-
-### [Path of the Three — Python RPG](https://github.com/raffindev/path-of-the-three)
-
-A turn-based RPG developed in Python as a practical environment for object-oriented programming, modular design, character behavior, and domain rules.
-
-`Python` `OOP` `Game Logic` `Modular Design`
-
----
+My approach combines practical problem-solving, clean code, automated testing and continuous learning.
 
 ## Tech Stack
 
-**Languages**
+<p align="left">
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="48" height="48">&nbsp;
+  <img src="./assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="48" height="48">&nbsp;
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48">&nbsp;
+  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="48" height="48">&nbsp;
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="48" height="48">&nbsp;
+  <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48">&nbsp;
+  <img src="./assets/icons/pytest.svg" alt="pytest" title="pytest" width="48" height="48">&nbsp;
+  <img src="./assets/icons/postman.svg" alt="Postman" title="Postman" width="48" height="48">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+Python · FastAPI · PostgreSQL · MySQL · SQL · Git · GitHub · pytest · Postman
 
-**Databases**
+## Featured Projects
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+### [FundWatch](https://github.com/raffindev/fundwatch)
 
-**Testing & Development Tools**
+**Financial Data Ingestion Pipeline** · v0.1
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+A Python backend system designed to ingest, validate, version and store public investment fund reports from Brazil's Securities and Exchange Commission (CVM).
 
-**Core Concepts**
+| Records processed and persisted | Unique funds | Passing automated tests |
+| :---: | :---: | :---: |
+| **537,880** | **25,507** | **94** |
 
-`Object-Oriented Programming` · `Domain Modeling` · `Business Rules` · `Data Validation` · `Relational Database Design` · `Transactions` · `Automated Testing`
+**Technical highlights**
+
+- CSV ingestion and data validation using real financial datasets.
+- Relational persistence with PostgreSQL and Psycopg 3.
+- File idempotency and duplicate prevention.
+- Historical data versioning and revision tracking.
+- Transaction management and import auditing.
+- Automated testing with pytest.
+
+**Stack:** `Python` · `PostgreSQL` · `Psycopg 3` · `pytest` · `SQL`
+
+*Results recorded during the local validation on November 16, 2026. The CLI ingestion pipeline is functional; REST API integration is planned.*
+
+[Explore FundWatch →](https://github.com/raffindev/fundwatch)
 
 ---
 
-## Currently Learning
+### [Path of the Three](https://github.com/raffindev/path-of-the-three)
 
-`HTTP` · `REST APIs` · `FastAPI` · `Docker` · `Pandas`
+**Turn-Based RPG & Game Systems** · v0.2 in development
 
-My current focus is strengthening Python and SQL fundamentals while expanding FundWatch from a validated ingestion pipeline into an API-based application.
+A fantasy RPG developed in Python, exploring object-oriented programming, domain modeling, modular architecture and game mechanics.
 
----
+| Core character attributes | Main characters | Architecture |
+| :---: | :---: | :---: |
+| **7** | **3** | **OOP** |
 
-## Connect
+**Technical highlights**
 
-I'm interested in connecting with developers, recruiters, and professionals working with Python, backend systems, databases, and financial technology.
+- Functional turn-based combat system in v0.1.
+- Object-oriented character modeling.
+- Race and class composition.
+- Attribute and health calculations with state validation.
+- JSON-based configurations.
+- Incremental refactoring and technical documentation.
 
-**LinkedIn:** [Rafael Souza](https://www.linkedin.com/in/rsouzadev/)
+**Stack:** `Python` · `OOP` · `JSON` · `Domain Modeling` · `Game Logic`
 
-**Email:** arch.rsouza@gmail.com
+*The character system and its initial attributes were manually validated in v0.2; full combat integration remains in development.*
+
+[Explore Path of the Three →](https://github.com/raffindev/path-of-the-three)
+
+## Engineering Focus
+
+- Clean, readable and maintainable code.
+- REST API design and backend development.
+- Modular architecture and domain modeling.
+- Relational database design and data integrity.
+- Automated testing and continuous improvement.
